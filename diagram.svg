@@ -1,0 +1,88 @@
+<svg class="light" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850.5 226" width="850.5" height="226" id="m727d55__root" data-diagram-type="ascii">
+  <style data-mercat-style="universal">.mercat text{font-family:'Google Sans',Roboto,Arial,sans-serif;fill:var(--m-text);dominant-baseline:central}.mercat .m-node .m-shape{fill:var(--m-node-fill);stroke:var(--m-node-stroke);stroke-width:1.5px}.mercat .m-edge .m-path{fill:none;stroke:var(--m-line);stroke-width:1.5px}.mercat .t-label{font-size:13px;font-weight:500}</style>
+  <style data-mercat-style="theme-light">#m727d55__root{--m-bg:#ffffff;--m-text:#1f1f1f;--m-line:#545454;--m-node-fill:#f8f9fa;--m-node-stroke:#747775}</style>
+  <style data-mercat-style="theme-dark">#m727d55__root.dark{--m-bg:#1f1f1f;--m-text:#e3e3e3;--m-line:#bfbfbf;--m-node-fill:#2d2e30;--m-node-stroke:#8e918f}</style>
+  <style data-mercat-style="type">#m727d55__root .rect-pill,#m727d55__root .stadium-pill{fill:var(--m-bg);stroke:var(--m-node-stroke);stroke-width:1.5px}#m727d55__root .label-text{fill:var(--m-text);font-size:13px;font-weight:500;white-space:pre}#m727d55__root .arrow-line{fill:none;stroke:var(--m-line);stroke-width:1.5px;stroke-linecap:round;stroke-linejoin:round}</style>
+  <style data-mercat-style="diagram">#m727d55__root text{font-family:Google Sans Mono, Roboto Mono, monospace}</style>
+  <g class="mercat mercat-ascii">
+    <defs>
+      <marker id="m727d55__mk-arrow" refX="9.45" refY="3.4" markerWidth="10.8" markerHeight="6.8" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+        <path d="M 0 0 L 10.8 3.4 L 0 6.8 Z" class="m-marker" fill="var(--m-line)" stroke="none"/>
+      </marker>
+    </defs>
+    <g class="m-node shape inner" id="m727d55__node__n0" data-role="step">
+      <rect x="15" y="15" width="123.5" height="20" rx="3" ry="3" class="m-shape rect-pill"/>
+      <text x="76.75" y="25" class="m-label t-label label-text" text-anchor="middle">CoinGecko API</text>
+    </g>
+    <g class="m-node shape inner" id="m727d55__node__n1" data-role="step">
+      <rect x="178.75" y="15" width="153" height="20" rx="10" ry="10" class="m-shape stadium-pill"/>
+      <text x="255.25" y="25" class="m-label t-label label-text" text-anchor="middle">1. collect_data</text>
+    </g>
+    <g class="m-node shape inner" id="m727d55__node__n2" data-role="step">
+      <rect x="372" y="15" width="115" height="20" rx="3" ry="3" class="m-shape rect-pill"/>
+      <text x="429.5" y="25" class="m-label t-label label-text" text-anchor="middle">raw_data.csv</text>
+    </g>
+    <g class="m-node shape inner" id="m727d55__node__n3" data-role="step">
+      <rect x="15" y="59" width="132" height="20" rx="3" ry="3" class="m-shape rect-pill"/>
+      <text x="81" y="69" class="m-label t-label label-text" text-anchor="middle">График Grafana</text>
+    </g>
+    <g class="m-node shape inner" id="m727d55__node__n4" data-role="step">
+      <rect x="193.5" y="59" width="191.5" height="20" rx="3" ry="3" class="m-shape rect-pill"/>
+      <text x="289.25" y="69" class="m-label t-label label-text" text-anchor="middle">Stats DB (PostgreSQL)</text>
+    </g>
+    <g class="m-node shape inner" id="m727d55__node__n5" data-role="step">
+      <rect x="451.8" y="59" width="176.4" height="20" rx="10" ry="10" class="m-shape stadium-pill"/>
+      <text x="540" y="69" class="m-label t-label label-text" text-anchor="middle">2. preprocess_data</text>
+    </g>
+    <g class="m-node shape inner" id="m727d55__node__n6" data-role="step">
+      <rect x="669.5" y="59" width="106.5" height="20" rx="3" ry="3" class="m-shape rect-pill"/>
+      <text x="722.75" y="69" class="m-label t-label label-text" text-anchor="middle">dataset.csv</text>
+    </g>
+    <g class="m-node shape inner" id="m727d55__node__n7" data-role="step">
+      <rect x="197.85" y="125" width="199.8" height="20" rx="10" ry="10" class="m-shape stadium-pill"/>
+      <text x="297.75" y="135" class="m-label t-label label-text" text-anchor="middle">4. evaluate_&amp;_promote</text>
+    </g>
+    <g class="m-node shape inner" id="m727d55__node__n8" data-role="step">
+      <rect x="436.55" y="125" width="215.4" height="20" rx="10" ry="10" class="m-shape stadium-pill"/>
+      <text x="544.25" y="135" class="m-label t-label label-text" text-anchor="middle">3. train_model + Optuna</text>
+    </g>
+    <g class="m-node shape inner" id="m727d55__node__n9" data-role="step">
+      <rect x="695" y="125" width="140.5" height="20" rx="3" ry="3" class="m-shape rect-pill"/>
+      <text x="765.25" y="135" class="m-label t-label label-text" text-anchor="middle">MLflow Registry</text>
+    </g>
+    <g class="m-node shape inner" id="m727d55__node__n10" data-role="step">
+      <rect x="168" y="191" width="191.5" height="20" rx="3" ry="3" class="m-shape rect-pill"/>
+      <text x="263.75" y="201" class="m-label t-label label-text" text-anchor="middle">FastAPI Model Service</text>
+    </g>
+    <g class="m-edge" id="m727d55__edge__n0__n1__0" data-role="connector">
+      <line x1="138.5" y1="25" x2="177.4" y2="25" class="m-path arrow-line" marker-end="url(#m727d55__mk-arrow)"/>
+    </g>
+    <g class="m-edge" id="m727d55__edge__n1__n2__0" data-role="connector">
+      <line x1="331.75" y1="25" x2="370.65" y2="25" class="m-path arrow-line" marker-end="url(#m727d55__mk-arrow)"/>
+    </g>
+    <g class="m-edge" id="m727d55__edge__n4__n3__0" data-role="connector">
+      <line x1="193.5" y1="69" x2="148.35" y2="69" class="m-path arrow-line" marker-end="url(#m727d55__mk-arrow)"/>
+    </g>
+    <g class="m-edge" id="m727d55__edge__n5__n4__0" data-role="connector">
+      <line x1="451.8" y1="69" x2="386.35" y2="69" class="m-path arrow-line" marker-end="url(#m727d55__mk-arrow)"/>
+    </g>
+    <g class="m-edge" id="m727d55__edge__n5__n6__0" data-role="connector">
+      <line x1="628.2" y1="69" x2="668.15" y2="69" class="m-path arrow-line" marker-end="url(#m727d55__mk-arrow)"/>
+    </g>
+    <g class="m-edge" id="m727d55__edge__n8__n7__0" data-role="connector">
+      <line x1="436.55" y1="135" x2="399" y2="135" class="m-path arrow-line" marker-end="url(#m727d55__mk-arrow)"/>
+    </g>
+    <g class="m-edge" id="m727d55__edge__n8__n9__0" data-role="connector">
+      <line x1="651.95" y1="135" x2="693.65" y2="135" class="m-path arrow-line" marker-end="url(#m727d55__mk-arrow)"/>
+    </g>
+    <g class="m-edge" id="m727d55__edge__n7__n4__0" data-role="connector">
+      <line x1="263.75" y1="125" x2="263.75" y2="80.35" class="m-path arrow-line" marker-end="url(#m727d55__mk-arrow)"/>
+    </g>
+    <g class="m-edge" id="m727d55__edge__n7__n10__0" data-role="connector">
+      <line x1="263.75" y1="145" x2="263.75" y2="189.65" class="m-path arrow-line" marker-end="url(#m727d55__mk-arrow)"/>
+    </g>
+    <g class="m-edge" id="m727d55__edge__n2__n8__0" data-role="connector">
+      <line x1="425.25" y1="35" x2="425.25" y2="133.65" class="m-path arrow-line" marker-end="url(#m727d55__mk-arrow)"/>
+    </g>
+  </g>
+</svg>
